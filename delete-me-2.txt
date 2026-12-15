@@ -1,0 +1,1 @@
+yamong delete_file test file delete-me-2.txt. Safe to delete.
